@@ -2,14 +2,13 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
-body{margin:0;background:var(--desk);color:var(--ink);font:18px/1.35 "Patrick Hand",system-ui,sans-serif;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:10px;user-select:none;-webkit-user-select:none}
+body{margin:0;background:var(--desk);color:var(--ink);font:18px/1.35 "Patrick Hand",system-ui,sans-serif;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:10px;padding:10px;user-select:none;-webkit-user-select:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 button{font:inherit;font-size:20px;color:var(--ink);background:var(--paper);border:2.5px solid var(--ink);border-radius:255px 14px 225px 14px/14px 225px 14px 255px;min-height:44px;padding:4px 16px;cursor:pointer;box-shadow:2px 3px 0 var(--ink)}
 button:active{transform:translate(2px,3px);box-shadow:none}
 button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 button.hot{background:var(--gold);color:#1d1b18}
-button.p1{border-color:var(--p1);box-shadow:2px 3px 0 var(--p1)}
-button.p2{border-color:var(--p2);box-shadow:2px 3px 0 var(--p2)}
+button.pc{border-color:var(--pc);box-shadow:2px 3px 0 var(--pc)}
 button.ai{background:var(--ink);color:var(--paper)}
 #stage{position:relative;width:min(100%,calc((100dvh - 130px) * 1.875));aspect-ratio:1200/640;background:var(--paper);box-shadow:0 10px 30px #0006;border-radius:4px}
 #cv{width:100%;height:100%;display:block;touch-action:none;border-radius:4px}
@@ -34,3 +33,12 @@ button.ai{background:var(--ink);color:var(--paper)}
 #desc{font:inherit;font-size:18px;color:var(--ink);background:var(--paper);border:2.5px solid var(--ink);border-radius:10px;min-height:44px;padding:6px 12px;width:min(480px,100%);flex:1 1 260px}
 .dots::after{content:"";animation:d 1.2s steps(4) infinite}
 @keyframes d{0%{content:""}25%{content:"."}50%{content:".."}75%{content:"..."}}
+button.zoom{min-width:44px;padding:0 10px;font-size:24px;line-height:1}
+.seg{display:inline-flex;flex-wrap:wrap;gap:6px}
+.seg button{min-height:40px;padding:2px 12px;font-size:18px}
+.prow{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:8px 0}
+.prow b{min-width:5.5em;font-weight:400;font:20px "Permanent Marker",cursive}
+.card details{margin:10px 0;border-top:2px dashed var(--soft);padding-top:8px}
+.card summary{cursor:pointer;font-size:20px;min-height:32px}
+.card .set{margin:8px 0}
+button:disabled{opacity:.45;cursor:not-allowed}
